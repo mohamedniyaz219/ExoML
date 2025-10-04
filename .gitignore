@@ -1,0 +1,15 @@
+# Python virtual environments and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js dependencies
+client/node_modules/
+server/node_modules/
+
+# Model artefacts generated locally
+ml/models/*.joblib
+ml/models/*.pkl
+
+# Local datasets and other large files
+ml/data/

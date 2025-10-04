@@ -1,0 +1,25 @@
+{
+  "feature_names": [
+    "ra",
+    "dec",
+    "pl_orbper",
+    "pl_orbperlim",
+    "pl_radelim",
+    "st_rad",
+    "st_radlim"
+  ],
+  "label_column": "koi_disposition",
+  "class_names": [
+    "APC",
+    "CANDIDATE",
+    "CONFIRMED",
+    "CP",
+    "FA",
+    "FALSE POSITIVE",
+    "FP",
+    "KP",
+    "PC",
+    "REFUTED"
+  ],
+  "model_path": "C:\\Users\\fathi\\OneDrive\\Desktop\\Nasa Space Apps\\ml\\models\\exoplanet_model.joblib"
+}
